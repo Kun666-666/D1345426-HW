@@ -1,0 +1,133 @@
+{
+  "completed_utc": "2026-11-23T06:14:32.225108+00:00",
+  "weights_sha256": "95867a7b12d58c74fb333986217bb1cacc45ef78b0f4fddc3a29811c6d1d906a",
+  "image_source": "original held-out 3001 JPEGs, original per-file Rule 4 labels independently verified",
+  "entry_point": "v3_pipeline.inspect_frame via v4_model.analyze_v4, image zone disabled, no manual zone",
+  "V1_V2_source": "published historical common split; V3 matched per-file 3001 live replay",
+  "full_test": {
+    "V1": {
+      "images": 3001,
+      "TP": 16,
+      "FP": 122,
+      "FN": 8,
+      "TN": 2855,
+      "precision": 0.11594202898550725,
+      "recall": 0.6666666666666666,
+      "f1": 0.19753086419753085
+    },
+    "V2": {
+      "images": 3001,
+      "TP": 14,
+      "FP": 71,
+      "FN": 10,
+      "TN": 2906,
+      "precision": 0.16470588235294117,
+      "recall": 0.5833333333333334,
+      "f1": 0.25688073394495414
+    },
+    "V3": {
+      "images": 3001,
+      "TP": 14,
+      "FP": 107,
+      "FN": 10,
+      "TN": 2870,
+      "precision": 0.11570247933884298,
+      "recall": 0.5833333333333334,
+      "f1": 0.19310344827586207
+    },
+    "V4": {
+      "images": 3001,
+      "TP": 15,
+      "FP": 66,
+      "FN": 9,
+      "TN": 2911,
+      "precision": 0.18518518518518517,
+      "recall": 0.625,
+      "f1": 0.2857142857142857
+    }
+  },
+  "fixed_120": {
+    "V1": {
+      "images": 120,
+      "TP": 6,
+      "FP": 5,
+      "FN": 6,
+      "TN": 103,
+      "precision": 0.5454545454545454,
+      "recall": 0.5,
+      "f1": 0.5217391304347826
+    },
+    "V2": {
+      "images": 120,
+      "TP": 6,
+      "FP": 4,
+      "FN": 6,
+      "TN": 104,
+      "precision": 0.6,
+      "recall": 0.5,
+      "f1": 0.5454545454545454
+    },
+    "V3": {
+      "images": 120,
+      "TP": 6,
+      "FP": 5,
+      "FN": 6,
+      "TN": 103,
+      "precision": 0.5454545454545454,
+      "recall": 0.5,
+      "f1": 0.5217391304347826
+    },
+    "V4": {
+      "images": 120,
+      "TP": 6,
+      "FP": 4,
+      "FN": 6,
+      "TN": 104,
+      "precision": 0.6,
+      "recall": 0.5,
+      "f1": 0.5454545454545454
+    }
+  },
+  "counts": {
+    "total": 3001,
+    "fixed": 120
+  },
+  "max_acceptable_FP": 70,
+  "max_acceptable_FN": 7,
+  "joint_acceptance": false,
+  "last_segment_wall_seconds": 246.63,
+  "median_ms_per_image": 66.3,
+  "examples": "first lexically sorted image in each observed TP/TN/FP/FN category, post-lock",
+  "paired_changes_by_truth": {
+    "V1": {
+      "0": {
+        "previous_wrong_now_correct": 58,
+        "previous_correct_now_wrong": 2
+      },
+      "1": {
+        "previous_wrong_now_correct": 0,
+        "previous_correct_now_wrong": 1
+      }
+    },
+    "V2": {
+      "0": {
+        "previous_wrong_now_correct": 9,
+        "previous_correct_now_wrong": 4
+      },
+      "1": {
+        "previous_wrong_now_correct": 2,
+        "previous_correct_now_wrong": 1
+      }
+    },
+    "V3": {
+      "0": {
+        "previous_wrong_now_correct": 45,
+        "previous_correct_now_wrong": 4
+      },
+      "1": {
+        "previous_wrong_now_correct": 2,
+        "previous_correct_now_wrong": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.txt text
+*.cmd text eol=crlf
+*.pt binary
+*.pth binary
+*.joblib binary
+*.jpg binary
+*.mp4 binary
+licenses/** -whitespace

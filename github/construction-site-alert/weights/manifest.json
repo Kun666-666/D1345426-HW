@@ -1,0 +1,42 @@
+[
+  {
+    "file": "appearance_mobilenet.pth",
+    "bytes": 10301335,
+    "sha256": "0e82b25ba86f7d4eb38bc4a0a69d7b8c5183eb9c609644b128003743ea71e8d0"
+  },
+  {
+    "file": "best.pt",
+    "bytes": 5498385,
+    "sha256": "33b3ea1fe816e8fd7273e414b9b584b828af24ec0e6ea34984ad52ad39840076"
+  },
+  {
+    "file": "model_config_v2.json",
+    "bytes": 313,
+    "sha256": "830bc0668818e6a771524df296c40713c52feef9184f73cdeedf802a0686879b"
+  },
+  {
+    "file": "relation_v2.joblib",
+    "bytes": 4536792,
+    "sha256": "50e1a801d98e57c5afdf77d592a35f7bcbdee65f1af8b15c0f256f8c4d6feb70"
+  },
+  {
+    "file": "v3_relation_pixels.joblib",
+    "bytes": 1693000,
+    "sha256": "614f5fe1c09260176218f185487226930897d1e4a2f07628aaba8a58b9167121"
+  },
+  {
+    "file": "v4_augmentation.joblib",
+    "bytes": 1439683,
+    "sha256": "fc4840464a440f474b8f5cf80ce52f86e9441e23a0902ac869a16db170762f21"
+  },
+  {
+    "file": "v4_policy.joblib",
+    "bytes": 970448,
+    "sha256": "95867a7b12d58c74fb333986217bb1cacc45ef78b0f4fddc3a29811c6d1d906a"
+  },
+  {
+    "file": "yolo11n.pt",
+    "bytes": 5613764,
+    "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1"
+  }
+]

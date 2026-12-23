@@ -1,0 +1,51 @@
+{
+  "scope": "fixed historical regression, model branch only",
+  "selected_before_test": "original_with_external",
+  "arms": [
+    {
+      "arm": "shipped_v4",
+      "images": 3001,
+      "TP": 15,
+      "FP": 66,
+      "FN": 9,
+      "TN": 2911,
+      "precision": 0.18518518518518517,
+      "recall": 0.625,
+      "f1": 0.2857142857142857
+    },
+    {
+      "arm": "original_with_external",
+      "images": 3001,
+      "TP": 15,
+      "FP": 66,
+      "FN": 9,
+      "TN": 2911,
+      "precision": 0.18518518518518517,
+      "recall": 0.625,
+      "f1": 0.2857142857142857
+    },
+    {
+      "arm": "repeat_control",
+      "images": 3001,
+      "TP": 15,
+      "FP": 66,
+      "FN": 9,
+      "TN": 2911,
+      "precision": 0.18518518518518517,
+      "recall": 0.625,
+      "f1": 0.2857142857142857
+    },
+    {
+      "arm": "image_augmentation",
+      "images": 3001,
+      "TP": 15,
+      "FP": 56,
+      "FN": 9,
+      "TN": 2921,
+      "precision": 0.2112676056338028,
+      "recall": 0.625,
+      "f1": 0.3157894736842105
+    }
+  ],
+  "note": "Test results are reported after locking and are not used to change the model or threshold."
+}

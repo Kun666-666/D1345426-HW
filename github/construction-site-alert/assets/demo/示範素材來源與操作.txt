@@ -1,0 +1,20 @@
+﻿工地 V4 操作素材｜來源及署名
+
+請選「V4 真實照片補訓版」，使用挖土機自動辨識，開啟模型告警通知。兩張照片皆來自訓練開發清單，用於課堂操作。獨立測試數據請見實測報告。
+
+示範01_挖土機近人告警.jpg
+Yi Cui et al., SafeBuild-Bench, KDD 2026, DOI 10.1145/3770855.3817581
+https://huggingface.co/datasets/peter23333/SafeBuild-Bench/blob/01a9b577398956941b595c4684ec134fed8c5ee4/images/229-02-20250719-1-EF1%282%29.jpg
+CC BY 4.0　https://creativecommons.org/licenses/by/4.0/
+原始照片僅重新命名；照片模型事件數 2。
+
+示範02_安全對照.jpg
+Yi Cui et al., SafeBuild-Bench, KDD 2026, DOI 10.1145/3770855.3817581
+https://huggingface.co/datasets/peter23333/SafeBuild-Bench/blob/01a9b577398956941b595c4684ec134fed8c5ee4/images/135-01-20251108-2-EF0%281%29.jpg
+CC BY 4.0　https://creativecommons.org/licenses/by/4.0/
+原始照片僅重新命名；照片模型事件數 0。
+
+示範03_安全與危險切換.mp4
+以這兩張照片依序回放；在同一畫布等比例調整尺寸、留黑邊並編碼為影片。兩張照片的署名與授權如上。
+片長 12 秒、2 fps，共 24 格。實測第 3 秒開始告警，第 6 秒解除，第 9 秒再度告警。
+詳情請見同目錄「示範素材來源與逐幀紀錄.json」。

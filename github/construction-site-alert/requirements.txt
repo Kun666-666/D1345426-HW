@@ -1,0 +1,14 @@
+ultralytics==8.4.177
+streamlit==1.67.0
+scikit-learn==1.8.0
+joblib==1.5.3
+opencv-python==5.0.0.93
+torch==2.11.0
+torchvision==0.26.0
+pyarrow==26.0.1
+imageio-ffmpeg==0.8.1
+numpy==2.5.5
+scipy==1.17.1
+Pillow==13.0.0
+PyYAML>=6
+streamlit-webrtc==0.79.1

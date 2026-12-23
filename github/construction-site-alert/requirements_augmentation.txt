@@ -1,0 +1,7 @@
+# Install into a Python environment with the CUDA-enabled torch 2.11.0 setup.
+scikit-learn==1.8.0
+joblib==1.5.3
+ultralytics==8.4.177
+numpy==2.4.6
+scipy==1.17.1
+threadpoolctl==3.8.0

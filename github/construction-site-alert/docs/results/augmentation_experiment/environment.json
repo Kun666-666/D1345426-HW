@@ -1,0 +1,10 @@
+{
+  "python": "3.11.16",
+  "torch": "2.11.0+cu128",
+  "sklearn": "1.8.0",
+  "ultralytics": "8.4.177",
+  "numpy": "2.4.6",
+  "opencv": "4.14.0",
+  "cuda": true,
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"
+}

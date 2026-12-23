@@ -1,0 +1,17 @@
+{
+  "run": "E3_p0.35",
+  "person_conf": 0.35,
+  "near_conf": 0.05,
+  "relation_conf": 0.65,
+  "risk_conf": 0.7,
+  "precision": 0.17142857142857143,
+  "recall": 0.75,
+  "f1": 0.27906976744186046,
+  "TN": 1415,
+  "FP": 29,
+  "FN": 2,
+  "TP": 6,
+  "images": 1452,
+  "positives": 8,
+  "margin": 0.15
+}

@@ -1,0 +1,30 @@
+{
+  "seed": 20261203,
+  "source_train_images": 74,
+  "source_risk_images": 37,
+  "source_control_images": 37,
+  "variants": [
+    "horizontal_flip",
+    "dark_080",
+    "bright_120",
+    "contrast_080",
+    "blur_3x3"
+  ],
+  "new_images": 370,
+  "negative_sampling": "fixed-seed sample of train negatives with person/machine candidates",
+  "source_groups": "all variants inherit original train source ID; validation and test unchanged",
+  "fixed_head": {
+    "trees": 220,
+    "min_leaf": 2,
+    "V2_weight": 0.5,
+    "validation_negative_FPR_budget": 0.02
+  },
+  "arms": [
+    "original_with_external",
+    "repeat_control",
+    "image_augmentation"
+  ],
+  "test_scope": "historical regression only, model branch, no manual zone or distance alarms",
+  "external_training": "retain the original 17-source cached external features without new variants",
+  "dataset_manifest_sha256": "6a7d61fd3d7435312734ea9629e16ee9a75e1a9220b63711be86a69ca85e20c9"
+}

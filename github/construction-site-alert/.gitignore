@@ -1,0 +1,39 @@
+# Local environments and caches
+.venv/
+.v4-env/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.yolo/
+Ultralytics/
+.cache/
+.ipynb_checkpoints/
+# Training data, experiment artifacts and user camera/incident records
+/data/*
+!/data/README.md
+/results/
+/outputs/
+/runs/
+/work/
+*.parquet
+*.npz
+*.sqlite*
+*.db
+*.log
+*.zip
+*.mp4
+!assets/demo/*.mp4
+weights/v4_dino_encoder.pt
+# Credentials and private settings
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+token*.txt
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

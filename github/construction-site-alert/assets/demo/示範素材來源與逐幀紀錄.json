@@ -1,0 +1,439 @@
+{
+  "photo_records": [
+    {
+      "source_id": "20250719_229-02-20250719-1-EF1(2)_id",
+      "source_url": "https://huggingface.co/datasets/peter23333/SafeBuild-Bench/blob/01a9b577398956941b595c4684ec134fed8c5ee4/images/229-02-20250719-1-EF1%282%29.jpg",
+      "source_label": "Civilized Construction",
+      "group": "safebuild_site_229",
+      "license": "CC BY 4.0",
+      "credit": "Yi Cui et al., SafeBuild-Bench, KDD 2026, DOI 10.1145/3770855.3817581",
+      "sha256": "0329cd83021a3aa5d2303cd94aea47797733b4727c8e8d30cd73664d0bb9c3e7",
+      "file": "示範01_挖土機近人告警.jpg",
+      "truth": 1,
+      "events": [
+        {
+          "type": "v4_worker_risk",
+          "box": [
+            1879,
+            1797,
+            2406,
+            2620
+          ],
+          "confidence": 0.49543998962492974
+        },
+        {
+          "type": "v4_worker_risk",
+          "box": [
+            1706,
+            1565,
+            2226,
+            2007
+          ],
+          "confidence": 0.49583452797280664
+        }
+      ],
+      "data_use": "V4 訓練開發資料中的操作示範",
+      "photo_change": "原始檔案，僅重新命名",
+      "source_description": "The construction site is messy with scattered debris and uneven ground, posing a risk of tripping and falling. Workers are operating in close proximity to heavy machinery without clear barriers or safety measures.",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "source_id": "20251108_135-01-20251108-2-EF0(1)_id",
+      "source_url": "https://huggingface.co/datasets/peter23333/SafeBuild-Bench/blob/01a9b577398956941b595c4684ec134fed8c5ee4/images/135-01-20251108-2-EF0%281%29.jpg",
+      "source_label": "No Hazard",
+      "group": "safebuild_site_135",
+      "license": "CC BY 4.0",
+      "credit": "Yi Cui et al., SafeBuild-Bench, KDD 2026, DOI 10.1145/3770855.3817581",
+      "sha256": "2efc9323d81743ab3c20caeda1daaa79737d7f1a500b216d09b6e22cc727027e",
+      "file": "示範02_安全對照.jpg",
+      "truth": 0,
+      "events": [],
+      "data_use": "V4 訓練開發資料中的操作示範",
+      "photo_change": "原始檔案，僅重新命名",
+      "source_description": "The construction site is orderly with vehicles parked appropriately and barriers in place.",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "video": {
+    "file": "示範03_安全與危險切換.mp4",
+    "sha256": "435d65d26e08ad1fc94d09f8a2848e1131272427a27959e90f9b2760583b8919",
+    "frames": 24,
+    "fps": 2,
+    "duration_seconds": 12,
+    "resolution": [
+      1280,
+      960
+    ],
+    "derivation": "依序使用兩張照片製作回放影片，等比例縮放，留黑邊，編碼 H.264。",
+    "transitions": [
+      {
+        "category": "model_alert",
+        "active": true,
+        "seconds": 3.0
+      },
+      {
+        "category": "model_alert",
+        "active": false,
+        "seconds": 6.0
+      },
+      {
+        "category": "model_alert",
+        "active": true,
+        "seconds": 9.0
+      }
+    ],
+    "frame_events": [
+      {
+        "seconds": 0.0,
+        "events": []
+      },
+      {
+        "seconds": 0.5,
+        "events": []
+      },
+      {
+        "seconds": 1.0,
+        "events": []
+      },
+      {
+        "seconds": 1.5,
+        "events": []
+      },
+      {
+        "seconds": 2.0,
+        "events": []
+      },
+      {
+        "seconds": 2.5,
+        "events": []
+      },
+      {
+        "seconds": 3.0,
+        "events": [
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              603,
+              571,
+              768,
+              832
+            ],
+            "confidence": 0.36252786783815194
+          },
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              544,
+              503,
+              712,
+              643
+            ],
+            "confidence": 0.39417301605382654
+          }
+        ]
+      },
+      {
+        "seconds": 3.5,
+        "events": [
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              603,
+              571,
+              768,
+              832
+            ],
+            "confidence": 0.36252786783815194
+          },
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              544,
+              503,
+              712,
+              643
+            ],
+            "confidence": 0.39417301605382654
+          }
+        ]
+      },
+      {
+        "seconds": 4.0,
+        "events": [
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              603,
+              571,
+              768,
+              832
+            ],
+            "confidence": 0.36252786783815194
+          },
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              544,
+              503,
+              712,
+              643
+            ],
+            "confidence": 0.39417301605382654
+          }
+        ]
+      },
+      {
+        "seconds": 4.5,
+        "events": [
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              603,
+              571,
+              768,
+              832
+            ],
+            "confidence": 0.36252786783815194
+          },
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              544,
+              503,
+              712,
+              643
+            ],
+            "confidence": 0.39417301605382654
+          }
+        ]
+      },
+      {
+        "seconds": 5.0,
+        "events": [
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              603,
+              571,
+              768,
+              832
+            ],
+            "confidence": 0.36252786783815194
+          },
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              544,
+              503,
+              712,
+              643
+            ],
+            "confidence": 0.39417301605382654
+          }
+        ]
+      },
+      {
+        "seconds": 5.5,
+        "events": [
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              603,
+              571,
+              768,
+              832
+            ],
+            "confidence": 0.36252786783815194
+          },
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              544,
+              503,
+              712,
+              643
+            ],
+            "confidence": 0.39417301605382654
+          }
+        ]
+      },
+      {
+        "seconds": 6.0,
+        "events": []
+      },
+      {
+        "seconds": 6.5,
+        "events": []
+      },
+      {
+        "seconds": 7.0,
+        "events": []
+      },
+      {
+        "seconds": 7.5,
+        "events": []
+      },
+      {
+        "seconds": 8.0,
+        "events": []
+      },
+      {
+        "seconds": 8.5,
+        "events": []
+      },
+      {
+        "seconds": 9.0,
+        "events": [
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              603,
+              571,
+              769,
+              832
+            ],
+            "confidence": 0.36252786783815194
+          },
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              544,
+              503,
+              712,
+              643
+            ],
+            "confidence": 0.3919294197580602
+          }
+        ]
+      },
+      {
+        "seconds": 9.5,
+        "events": [
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              603,
+              571,
+              769,
+              832
+            ],
+            "confidence": 0.36252786783815194
+          },
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              544,
+              503,
+              712,
+              643
+            ],
+            "confidence": 0.3919294197580602
+          }
+        ]
+      },
+      {
+        "seconds": 10.0,
+        "events": [
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              603,
+              571,
+              769,
+              832
+            ],
+            "confidence": 0.36252786783815194
+          },
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              544,
+              503,
+              712,
+              643
+            ],
+            "confidence": 0.3919294197580602
+          }
+        ]
+      },
+      {
+        "seconds": 10.5,
+        "events": [
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              603,
+              571,
+              769,
+              832
+            ],
+            "confidence": 0.36252786783815194
+          },
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              544,
+              503,
+              712,
+              643
+            ],
+            "confidence": 0.3919294197580602
+          }
+        ]
+      },
+      {
+        "seconds": 11.0,
+        "events": [
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              603,
+              571,
+              769,
+              832
+            ],
+            "confidence": 0.36252786783815194
+          },
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              544,
+              503,
+              712,
+              643
+            ],
+            "confidence": 0.3919294197580602
+          }
+        ]
+      },
+      {
+        "seconds": 11.5,
+        "events": [
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              603,
+              571,
+              769,
+              832
+            ],
+            "confidence": 0.36252786783815194
+          },
+          {
+            "type": "v4_worker_risk",
+            "box": [
+              544,
+              503,
+              712,
+              643
+            ],
+            "confidence": 0.3919294197580602
+          }
+        ]
+      }
+    ]
+  },
+  "model": "V4 真實照片補訓版",
+  "weights_sha256": "95867a7b12d58c74fb333986217bb1cacc45ef78b0f4fddc3a29811c6d1d906a",
+  "verification": "使用正式 Demo inspect_frame() 與 EpisodeSender；僅記錄狀態轉換，無對外交付。"
+}

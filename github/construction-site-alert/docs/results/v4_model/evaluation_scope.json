@@ -1,0 +1,7 @@
+{
+  "image_task": "Photo-level source Rule 4 worker exposure. FP and FN count images, not persons or frames per physical incident.",
+  "frozen_prior_scope": "Grouped out-of-fold scores withhold the current V4 head's original source images. The frozen pre-existing YOLO and V2 prior used original training images in earlier versions, so the head's train OOF is not an independent end-to-end evaluation.",
+  "validation_scope": "Original 1452 validation images with only 8 positives were reused for development and threshold selection. The previously published 3001-image split is a historical regression test. V4 image-level results on that split are not a prospective test at a new site.",
+  "external_supervision": "Source-published image-level descriptions with project-added approximate worker boxes. Seven external hazard images all contribute supervised candidates. Explicit No Hazard/Good Practice photos only contribute rows when the frozen front end proposes people. Unmarked workers in partially annotated positive images are not negative samples.",
+  "external_holdout": "eLCOSH #77 is an image-level hazard annotation from a held-out source group with no ground truth worker box. A one-photo result is a demonstration, not a site-wide accuracy estimate."
+}

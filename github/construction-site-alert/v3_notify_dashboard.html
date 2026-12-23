@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>工地告警值班台</title>
+<style>
+:root{color-scheme:light;--ink:#16383c;--teal:#126566;--paper:#f5f4ef;--line:#cbd7d3;--alarm:#9c3e27}
+*{box-sizing:border-box}body{margin:0;font-family:"Microsoft JhengHei",sans-serif;color:var(--ink);background:var(--paper)}
+main{max-width:980px;margin:0 auto;padding:clamp(18px,5vw,64px)}h1{font-size:clamp(30px,5vw,50px);letter-spacing:.04em;margin:0 0 14px}h2{margin:0;font-size:20px}
+header p{margin:0 0 24px;color:#4c6666}button{font:inherit;border:1px solid #8aa39c;background:white;color:var(--ink);border-radius:5px;padding:.48em .85em;cursor:pointer}button:focus-visible{outline:3px solid #c78904}button:disabled{opacity:.55;cursor:default}
+.summary{border-top:3px solid var(--teal);background:white;padding:18px 20px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}.count{font-size:24px;font-weight:700}.pending{color:var(--alarm)}.bar{display:flex;gap:10px;align-items:center;margin:22px 0 12px;flex-wrap:wrap}.bar h2{margin-right:auto}
+#status,#msg,.meta{font-size:14px;color:#4c6666}#status[data-offline="true"],#msg[role="alert"]{color:var(--alarm)}#msg:empty{display:none}.events{padding:0;list-style:none;margin:0}
+.event{background:white;border-left:4px solid #acbcb5;margin:9px 0;padding:13px 17px;overflow-wrap:anywhere}.event.open{border-color:var(--alarm)}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.label{font-size:17px;font-weight:700}.description,.meta{margin:7px 0 0}.empty{padding:28px 0;color:#4c6666}.ack{color:#47645c;font-size:14px}.pages{display:flex;gap:10px;margin-top:14px}
+.integration{display:inline-block;margin-top:8px;color:var(--teal);font-size:14px}
+</style></head><body><main>
+<header><h1>工地告警值班台</h1><p>上傳端送出事件後，值班台每兩秒更新。確認事件會留下處理時間。</p></header>
+<section class="summary" aria-label="值班狀態"><div><div class="count" id="count" aria-live="polite">讀取中</div><div id="status" role="status">正在連線</div></div><button id="sound" aria-pressed="false">開啟提示音並試聽</button></section>
+<div class="bar" aria-label="通知方式">
+<button id="desktop">啟用桌面通知</button>
+<label><input type="checkbox" id="remind" checked> 未確認事件每 30 秒提醒</label>
+<button id="export">下載目前頁面 CSV</button></div>
+<section><div class="bar"><h2>事件紀錄</h2><label><input type="checkbox" id="pending" checked> 僅顯示待確認</label></div>
+<p id="msg" role="alert"></p><ul class="events" id="events"></ul><div class="pages"><button id="latest" hidden>回到最新</button><button id="older" hidden>較早事件</button></div></section>
+</main><script src="/dashboard.js" defer></script></body></html>

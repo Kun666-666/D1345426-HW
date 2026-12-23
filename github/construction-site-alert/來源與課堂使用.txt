@@ -1,0 +1,19 @@
+ConstructionSite 10k 的標註由 Xuezheng Chen 與 Zhengbo Zou 發布，工地照片源自 MOCS。原始作品、修改與引用資訊請見資料卡。報告、簡報中的研究例圖用作課堂學術展示。第三方取得完整照片請循作者管道。
+https://huggingface.co/datasets/LouisChen15/ConstructionSite
+https://www.wjx.cn/vm/wWGwSOc.aspx
+
+SafeBuild-Bench 的兩張示範照片由 Yi Cui 等人發布，使用 CC BY 4.0。來源版本、圖說與授權記載在 outputs/v4/samples/示範素材來源與操作.txt。照片原檔依用途重新命名。十二秒示範影片以兩張實照縮放加黑邊並交替播放。
+https://huggingface.co/datasets/peter23333/SafeBuild-Bench
+https://creativecommons.org/licenses/by/4.0/
+
+獨立測試照片 eLCOSH #77，攝影 NIOSH/John Rekus/elcosh.org。其他 eLCOSH 影像、作者及非商業教學使用條款列於 data/v4_external/資料來源與標註.md。三張安全機構教材照片以原始出處、專題補作的人員框及訓練特徵隨附，原圖可依來源文件頁碼核對。
+https://elcosh.org/image/351/i000077/77.html
+https://elcosh.org/
+https://www.cpwr.com/
+
+物件偵測採用 Ultralytics YOLO11 和該專案 AGPL-3.0 授權，文字附於 licenses/Ultralytics-AGPL.txt。專題以此權重微調了挖土機與危險人員的偵測器。MobileNetV3 的程式和上游權重出處見 PyTorch Torchvision。DINOv2 特徵用於驗證對照；研究的來源修訂與權重雜湊在 results/v4_model/protocol.json。正式 V4 的外觀分支權重為零。
+https://github.com/ultralytics/ultralytics
+https://github.com/pytorch/vision
+https://github.com/facebookresearch/dinov2
+模型作者 Maxime Oquab 等人。研究用 DINOv2-S 由本專題依上游權重匯出為 224 像素的 TorchScript 特徵擷取器，檔案為 weights/v4_dino_encoder.pt。模型授權 Apache-2.0，條款另附於 licenses。
+https://huggingface.co/timm/vit_small_patch14_dinov2.lvd142m
